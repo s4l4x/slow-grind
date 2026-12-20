@@ -1,6 +1,6 @@
 # The Sloooooow Grind
 
-Coffee artwork and laser engraving notes, organized by edition.
+Coffee artwork, laser engraving notes, and CNC sign files, organized by edition.
 
 ## [December 2026 holiday edition](2026-12-holiday/)
 
@@ -15,3 +15,5 @@ Coffee artwork and laser engraving notes, organized by edition.
 | [Full-color relief](2026-08-burning-man/slow-grind-2026-08-burning-man-full-color.png) | [Flat color](2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png) | [Bold laser](2026-08-burning-man/slow-grind-2026-08-burning-man-laser-bold.png) |
 | :---: | :---: | :---: |
 | <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-full-color.png" width="260" alt="Dancing yellow coffee mugs beneath raised gold lettering, with the Burning Man figure between the steam curls"> | <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png" width="260" alt="Two dancing coffee mugs with the Burning Man figure between them and orange and turquoise waves behind them"> | <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-laser-bold.png" width="260" alt="Grayscale relief of the dancing mugs and Burning Man figure for laser engraving"> |
+
+[Coffee bar sign](2026-08-burning-man/sign/) · VCarve project, vector artwork, and archived ShopBot files

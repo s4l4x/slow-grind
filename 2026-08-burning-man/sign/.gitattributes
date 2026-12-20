@@ -1,0 +1,3 @@
+# Preserve the original ShopBot line endings across platforms.
+shopbot/*.sbp -text
+*.crv binary

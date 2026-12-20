@@ -7,3 +7,7 @@
 All three PNGs are 1200 × 1200 pixels and share the same circular edge with transparent corners. The two color versions use RGB.
 
 The **Bold laser** file uses 8-bit grayscale and is sized for a 130 mm diameter. Glowforge settings for this edition haven’t been tested yet.
+
+## Coffee bar sign
+
+The [sign folder](sign/) contains the [VCarve project](sign/Asset%201%2000%20setup.crv), the [SVG with a transparent mug handle](sign/slow-grind-2026-08-burning-man-sign-knockout.svg), and a [comparison of the four ShopBot files](sign/#shopbot-files).
