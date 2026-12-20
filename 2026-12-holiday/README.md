@@ -1,4 +1,4 @@
-# Slow Grind · December 2026 holiday edition
+# The Sloooooow Grind · December 2026 holiday edition
 
 | [Full-color relief](slow-grind-2026-12-holiday-full-color.png) | [Flat color](slow-grind-2026-12-holiday-flat.png) | [Bold laser](slow-grind-2026-12-holiday-laser-bold.png) |
 | :---: | :---: | :---: |
