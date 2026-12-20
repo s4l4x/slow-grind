@@ -83,4 +83,4 @@ The original rail projects 37 mm beyond the front. The revised profile changes t
 
 Reverse the sequence to pack the bar flat.
 
-[Back to the Burning Man edition](../) · [Coffee bar sign](../sign/)
+[Project home](../) · [Coffee bar sign](sign/) · [Burning Man logos](../logos/2026-08-burning-man/)

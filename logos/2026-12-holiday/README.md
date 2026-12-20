@@ -35,3 +35,5 @@ These are observations from earlier artwork. Speed and power are the values ente
 3. Compare the app’s time estimate at **90 lines/cm** with the next lower available resolution. Keep the artwork, size and other settings the same. Check a sample for banding or lost detail before using a lower resolution for a batch.
 
 See [Glowforge’s manual settings guide](https://support.glowforge.com/hc/en-us/articles/360033633574-Working-With-Manual-Mode) and [material compatibility guidance](https://support.glowforge.com/hc/en-us/articles/4605593296027-non-proofgrade-materials-faq).
+
+[All logos](../) · [Project home](../../)

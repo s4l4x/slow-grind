@@ -19,4 +19,4 @@ The VCarve project’s embedded preview and toolpath names confirm the mug desig
 
 ![The pocketed mug design on the left and the overlapping square profiles, circle, and six hole centers on the right](slow-grind-sign-toolpaths.png)
 
-[Back to the Burning Man edition](../)
+[Coffee bar build guide](../) · [Burning Man logos](../../logos/2026-08-burning-man/) · [Project home](../../)
