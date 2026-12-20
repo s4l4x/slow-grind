@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+<rect width="2440" height="1220" fill="none" stroke="#bbb" stroke-width="0.5" stroke-dasharray="8 8"/>
+<text x="20" y="1204" font-family="Helvetica,Arial" font-size="26" fill="#999">CUT FROM SHEET A (17.6-17.7mm) - front, side L, rail, L shelves - slots are finished dims: add cutter comp + dogbones in CAM</text>
+<g transform="translate(10,10)">
+  <path d="M 0.00,18.00 L 200.00,18.00 L 200.00,0.00 L 300.00,0.00 L 300.00,18.00 L 550.00,18.00 L 550.00,0.00 L 650.00,0.00 L 650.00,18.00 L 900.00,18.00 L 900.00,0.00 L 1000.00,0.00 L 1000.00,18.00 L 1200.00,18.00 L 1200.00,1200.00 L 0.00,1200.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="20.100" y="1009.850" width="17.800" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="1162.050" y="1009.850" width="17.900" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="20.100" y="559.850" width="17.800" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="1162.050" y="559.850" width="17.900" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="20.100" y="109.850" width="17.800" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="1162.050" y="109.850" width="17.900" height="80.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="299.850" y="285.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="799.850" y="285.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="264.350" y="1050.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="835.350" y="1050.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="264.350" y="680.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="835.350" y="680.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="470" y="600" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">FRONT</text>
+</g>
+<g transform="translate(1220,10)">
+  <path d="M 18.00,18.00 L 48.00,18.00 L 48.00,0.00 L 148.00,0.00 L 148.00,18.00 L 178.00,18.00 L 178.00,285.00 L 237.85,285.00 L 237.85,302.90 L 338.15,302.90 L 338.15,285.00 L 397.85,285.00 L 397.85,302.90 L 498.15,302.90 L 498.15,285.00 L 518.00,285.00 L 518.00,1200.00 L 18.00,1200.00 L 18.00,1090.00 L 0.00,1090.00 L 0.00,1010.00 L 18.00,1010.00 L 18.00,640.00 L 0.00,640.00 L 0.00,560.00 L 18.00,560.00 L 18.00,190.00 L 0.00,190.00 L 0.00,110.00 L 18.00,110.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="57.850" y="285.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="67.850" y="1050.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="237.850" y="1050.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="67.850" y="680.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="237.850" y="680.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="130" y="600" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SIDE L</text>
+</g>
+<g transform="translate(2048,10) rotate(90)">
+  <path d="M 15.0,0 H 1185.0 A 15.0,15.0 0 0 1 1200.0,15.0 V 285.0 A 15.0,15.0 0 0 1 1185.0,300.0 H 15.0 A 15.0,15.0 0 0 1 0,285.0 V 15.0 A 15.0,15.0 0 0 1 15.0,0 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="199.850" y="37.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="549.850" y="37.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="899.850" y="37.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="20.100" y="84.850" width="17.800" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="1162.050" y="84.850" width="17.900" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="400" y="160" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">RAIL TOP</text>
+</g>
+<g transform="translate(2430,10) rotate(90)">
+  <path d="M 18.00,18.00 L 244.50,18.00 L 244.50,0.00 L 344.50,0.00 L 344.50,18.00 L 571.00,18.00 L 571.00,68.00 L 589.00,68.00 L 589.00,168.00 L 571.00,168.00 L 571.00,368.00 L 18.00,368.00 L 18.00,338.00 L 0.00,338.00 L 0.00,238.00 L 18.00,238.00 L 18.00,168.00 L 0.00,168.00 L 0.00,68.00 L 18.00,68.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="120" y="300" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SHELF L1</text>
+</g>
+<g transform="translate(2430,610) rotate(90)">
+  <path d="M 18.00,18.00 L 244.50,18.00 L 244.50,0.00 L 344.50,0.00 L 344.50,18.00 L 571.00,18.00 L 571.00,68.00 L 589.00,68.00 L 589.00,168.00 L 571.00,168.00 L 571.00,368.00 L 18.00,368.00 L 18.00,338.00 L 0.00,338.00 L 0.00,238.00 L 18.00,238.00 L 18.00,168.00 L 0.00,168.00 L 0.00,68.00 L 18.00,68.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="120" y="300" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SHELF L2</text>
+</g>
+</svg>

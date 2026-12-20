@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+<rect width="2440" height="1220" fill="none" stroke="#bbb" stroke-width="0.5" stroke-dasharray="8 8"/>
+<text x="20" y="1204" font-family="Helvetica" font-size="26" fill="#999">RAIL v7 on SHEET C - slots 17.80 (A-cut tabs) - finished dims: cutter comp + dogbones/T-bones in CAM</text>
+<g transform="translate(15,15)">
+<path d="M 15.0,0 H 1185.0 A 15.0,15.0 0 0 1 1200.0,15.0 V 416.7625 A 15.0,15.0 0 0 1 1185.0,431.7625 H 1130.8625 A 15.0,15.0 0 0 1 1115.8625,416.7625 V 327.5 A 10.0,10.0 0 0 0 1105.8625,317.5 H 94.13749999999999 A 10.0,10.0 0 0 0 84.13749999999999,327.5 V 416.7625 A 15.0,15.0 0 0 1 69.13749999999999,431.7625 H 15.0 A 15.0,15.0 0 0 1 0,416.7625 V 15.0 A 15.0,15.0 0 0 1 15.0,0 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+<rect x="199.850" y="227.600" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+<rect x="549.850" y="227.600" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+<rect x="899.850" y="227.600" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+<rect x="20.100" y="275.350" width="17.800" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+<rect x="1162.100" y="275.350" width="17.800" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+<text x="450" y="130" font-family="Helvetica" font-size="32" fill="#1a56db" stroke="none">RAIL TOP v7 - CUT FROM SHEET C (18.05mm)</text>
+</g>
+</svg>

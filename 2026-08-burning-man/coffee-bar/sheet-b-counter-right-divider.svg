@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2440mm" height="1220mm" viewBox="0 0 2440 1220">
+<rect width="2440" height="1220" fill="none" stroke="#bbb" stroke-width="0.5" stroke-dasharray="8 8"/>
+<text x="20" y="1204" font-family="Helvetica,Arial" font-size="26" fill="#999">CUT FROM SHEET B (17.8mm) - side R, counter, divider, R shelves - slots are finished dims: add cutter comp + dogbones in CAM</text>
+<g transform="translate(10,10)">
+  <path d="M 18.00,18.00 L 48.00,18.00 L 48.00,0.00 L 148.00,0.00 L 148.00,18.00 L 178.00,18.00 L 178.00,285.00 L 237.85,285.00 L 237.85,302.90 L 338.15,302.90 L 338.15,285.00 L 397.85,285.00 L 397.85,302.90 L 498.15,302.90 L 498.15,285.00 L 518.00,285.00 L 518.00,1200.00 L 18.00,1200.00 L 18.00,1090.00 L 0.00,1090.00 L 0.00,1010.00 L 18.00,1010.00 L 18.00,640.00 L 0.00,640.00 L 0.00,560.00 L 18.00,560.00 L 18.00,190.00 L 0.00,190.00 L 0.00,110.00 L 18.00,110.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="57.850" y="285.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="67.850" y="1050.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="237.850" y="1050.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="67.850" y="680.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="237.850" y="680.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="130" y="600" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SIDE R</text>
+</g>
+<g transform="translate(540,28)">
+  <path d="M 18.00,18.00 L 280.00,18.00 L 280.00,0.00 L 380.00,0.00 L 380.00,18.00 L 780.00,18.00 L 780.00,0.00 L 880.00,0.00 L 880.00,18.00 L 1142.00,18.00 L 1142.00,58.00 L 1160.00,58.00 L 1160.00,158.00 L 1142.00,158.00 L 1142.00,238.00 L 1160.00,238.00 L 1160.00,338.00 L 1142.00,338.00 L 1142.00,398.00 L 1160.00,398.00 L 1160.00,498.00 L 1142.00,498.00 L 1142.00,518.00 L 18.00,518.00 L 18.00,498.00 L 0.00,498.00 L 0.00,398.00 L 18.00,398.00 L 18.00,338.00 L 0.00,338.00 L 0.00,238.00 L 18.00,238.00 L 18.00,158.00 L 0.00,158.00 L 0.00,58.00 L 18.00,58.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="571.050" y="117.850" width="17.900" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="571.050" y="337.850" width="17.900" height="100.300" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="470" y="280" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">COUNTER</text>
+</g>
+<g transform="translate(1473,556) rotate(90)">
+  <path d="M 0.00,18.00 L 100.00,18.00 L 100.00,0.00 L 200.00,0.00 L 200.00,18.00 L 320.00,18.00 L 320.00,0.00 L 420.00,0.00 L 420.00,18.00 L 500.00,18.00 L 500.00,915.00 L 0.00,915.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="49.850" y="765.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="219.850" y="765.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="49.850" y="395.100" width="100.300" height="17.800" fill="none" stroke="#000" stroke-width="0.8"/>
+  <rect x="219.850" y="395.050" width="100.300" height="17.900" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="300" y="250" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">DIVIDER</text>
+</g>
+<g transform="translate(1710,10)">
+  <path d="M 18.00,18.00 L 244.50,18.00 L 244.50,0.00 L 344.50,0.00 L 344.50,18.00 L 571.00,18.00 L 571.00,238.00 L 589.00,238.00 L 589.00,338.00 L 571.00,338.00 L 571.00,368.00 L 18.00,368.00 L 18.00,338.00 L 0.00,338.00 L 0.00,238.00 L 18.00,238.00 L 18.00,168.00 L 0.00,168.00 L 0.00,68.00 L 18.00,68.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="120" y="300" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SHELF R1</text>
+</g>
+<g transform="translate(1710,390)">
+  <path d="M 18.00,18.00 L 244.50,18.00 L 244.50,0.00 L 344.50,0.00 L 344.50,18.00 L 571.00,18.00 L 571.00,238.00 L 589.00,238.00 L 589.00,338.00 L 571.00,338.00 L 571.00,368.00 L 18.00,368.00 L 18.00,338.00 L 0.00,338.00 L 0.00,238.00 L 18.00,238.00 L 18.00,168.00 L 0.00,168.00 L 0.00,68.00 L 18.00,68.00 Z" fill="none" stroke="#000" stroke-width="0.8"/>
+  <text x="120" y="300" font-family="Helvetica,Arial" font-size="32" fill="#1a56db" stroke="none">SHELF R2</text>
+</g>
+</svg>

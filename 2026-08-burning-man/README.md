@@ -11,3 +11,9 @@ The **Bold laser** file uses 8-bit grayscale and is sized for a 130 mm diameter.
 ## Coffee bar sign
 
 The [sign folder](sign/) contains the [VCarve project](sign/Asset%201%2000%20setup.crv), the [SVG with a transparent mug handle](sign/slow-grind-2026-08-burning-man-sign-knockout.svg), and a [comparison of the four ShopBot files](sign/#shopbot-files).
+
+## Coffee bar
+
+The [coffee bar build guide](coffee-bar/) covers the original two-sheet bar and the revised raised rail. The [new rail top](coffee-bar/sheet-c-revised-rail-top.svg) replaces the rail on Sheet A. Both versions use the same working counter on Sheet B.
+
+[Compare the two rail tops](coffee-bar/#rail-top-options)
