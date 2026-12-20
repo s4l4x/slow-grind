@@ -1,9 +1,10 @@
 # Slow Grind · December 2026 holiday edition
 
-| [Bold laser PNG](slow-grind-2026-12-holiday-laser-bold.png) | [Full-color PNG](slow-grind-2026-12-holiday-full-color.png) |
-| --- | --- |
-| <img src="slow-grind-2026-12-holiday-laser-bold.png" width="340" alt="Grayscale skating badge with transparent corners"> | <img src="slow-grind-2026-12-holiday-full-color.png" width="340" alt="Full-color relief illustration of the skating mugs"> |
-| 1200 × 1200 px · 8-bit grayscale with alpha | 1200 × 1200 px · RGB with alpha |
+| [Full-color relief](slow-grind-2026-12-holiday-full-color.png) | [Flat color](slow-grind-2026-12-holiday-flat.png) | [Bold laser](slow-grind-2026-12-holiday-laser-bold.png) |
+| :---: | :---: | :---: |
+| <img src="slow-grind-2026-12-holiday-full-color.png" width="260" alt="Yellow coffee mugs ice skating in a winter scene with raised gold lettering"> | <img src="slow-grind-2026-12-holiday-flat.png" width="260" alt="Skating mugs in flat colors with black outlines"> | <img src="slow-grind-2026-12-holiday-laser-bold.png" width="260" alt="Grayscale skating badge for laser engraving"> |
+
+All three PNGs are 1200 × 1200 pixels with transparent corners. The two color versions use RGB. The Bold laser version uses 8-bit grayscale.
 
 ## Glowforge settings
 
