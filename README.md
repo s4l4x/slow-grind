@@ -18,4 +18,4 @@ Coffee artwork, laser engraving notes, and CNC files for the bar and sign, organ
 
 [Coffee bar sign](2026-08-burning-man/sign/) · VCarve project, vector artwork, and archived ShopBot files
 
-[Slot-together coffee bar](2026-08-burning-man/coffee-bar/) · Original two-sheet build, revised rail top, and assembly guide
+[Slot-together coffee bar](2026-08-burning-man/coffee-bar/) · [3D models and renderings](2026-08-burning-man/coffee-bar/#revised-bar-in-3d) · [Build photos](2026-08-burning-man/coffee-bar/#build-photos) · [Assembly guide](2026-08-burning-man/coffee-bar/#assembly)

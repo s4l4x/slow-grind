@@ -17,3 +17,5 @@ The [sign folder](sign/) contains the [VCarve project](sign/Asset%201%2000%20set
 The [coffee bar build guide](coffee-bar/) covers the original two-sheet bar and the revised raised rail. The [new rail top](coffee-bar/sheet-c-revised-rail-top.svg) replaces the rail on Sheet A. Both versions use the same working counter on Sheet B.
 
 [Compare the two rail tops](coffee-bar/#rail-top-options)
+
+[3D models and renderings](coffee-bar/#revised-bar-in-3d) · [Build photos](coffee-bar/#build-photos)

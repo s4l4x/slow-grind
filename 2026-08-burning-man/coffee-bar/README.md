@@ -4,6 +4,28 @@ This two-tier plywood bar slots together by hand without glue or fasteners. The 
 
 **For the updated bar**, use Sheets A and B, skip the part marked `RAIL TOP` on A, and use the replacement on Sheet C. For the original bar, use all parts on A and B. If you already have the bar and only want the new top, start with Sheet C.
 
+## Revised bar in 3D
+
+[Interactive model (USDZ)](models/coffee-bar.usdz) · [Editable Blender scene](models/coffee-bar.blend) · [Build guide](#sheet-layouts)
+
+The model uses the body from Sheets A and B and the deeper rail from Sheet C. The overhead view shows the two short returns at the ends of the rail. The side view shows how far it projects toward customers.
+
+| [Working side](renderings/working-side.png) | [Customer side](renderings/front.png) |
+| :---: | :---: |
+| <img src="renderings/working-side.png" width="380" alt="Two shelf bays and the recessed work surface below the raised rail"> | <img src="renderings/front.png" width="380" alt="Closed front panel with exposed plywood tabs under the serving rail"> |
+| [Overhead](renderings/top.png) | [Side profile](renderings/profile.png) |
+| <img src="renderings/top.png" width="380" alt="Sheet C rail with a deep center and two rounded returns"> | <img src="renderings/profile.png" width="285" alt="Serving rail projecting over the front panel and the lower work counter behind it"> |
+
+Download the USDZ to rotate the assembled bar in Quick Look. The Blender scene includes ten separate plywood panels, four cameras, and packed wood textures. The wood grain and finish are simulated.
+
+## Build photos
+
+These photos show the original rectangular rail during assembly. The renderings above show the later Sheet C revision.
+
+| [Customer side](photos/customer-side.jpg) | [Working side](photos/working-side.jpg) | [Counter detail](photos/counter-detail.jpg) |
+| :---: | :---: | :---: |
+| <img src="photos/customer-side.jpg" width="288" alt="Assembled front panel and side with exposed tab joints"> | <img src="photos/working-side.jpg" width="288" alt="Open shelves and working counter during sanding"> | <img src="photos/counter-detail.jpg" width="162" alt="Close view of the original rail and counter slots"> |
+
 ## Sheet layouts
 
 Each SVG is drawn at full scale on a 2,440 × 1,220 mm sheet. The thicknesses below are measurements from the original build. Left and right are as seen from behind the bar.
