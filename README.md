@@ -12,6 +12,6 @@ Coffee artwork and laser engraving notes, organized by edition.
 
 ## [August 2026 Burning Man edition](2026-08-burning-man/)
 
-| [Flat color](2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png) |
-| :---: |
-| <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png" width="260" alt="Two dancing coffee mugs with the Burning Man figure between them and orange and turquoise waves behind them"> |
+| [Full-color relief](2026-08-burning-man/slow-grind-2026-08-burning-man-full-color.png) | [Flat color](2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png) | [Bold laser](2026-08-burning-man/slow-grind-2026-08-burning-man-laser-bold.png) |
+| :---: | :---: | :---: |
+| <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-full-color.png" width="260" alt="Dancing yellow coffee mugs beneath raised gold lettering, with the Burning Man figure between the steam curls"> | <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-flat.png" width="260" alt="Two dancing coffee mugs with the Burning Man figure between them and orange and turquoise waves behind them"> | <img src="2026-08-burning-man/slow-grind-2026-08-burning-man-laser-bold.png" width="260" alt="Grayscale relief of the dancing mugs and Burning Man figure for laser engraving"> |
