@@ -3,7 +3,7 @@
 | [Bold laser PNG](slow-grind-2026-12-holiday-laser-bold.png) | [Full-color PNG](slow-grind-2026-12-holiday-full-color.png) |
 | --- | --- |
 | <img src="slow-grind-2026-12-holiday-laser-bold.png" width="340" alt="Grayscale skating badge with transparent corners"> | <img src="slow-grind-2026-12-holiday-full-color.png" width="340" alt="Full-color relief illustration of the skating mugs"> |
-| 1200 × 1200 px · 8-bit grayscale with alpha | 1254 × 1254 px · RGB with a black background |
+| 1200 × 1200 px · 8-bit grayscale with alpha | 1200 × 1200 px · RGB with alpha |
 
 ## Glowforge settings
 
